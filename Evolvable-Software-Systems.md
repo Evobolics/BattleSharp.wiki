@@ -1,10 +1,6 @@
 # Abstract
 The purpose of this website is to teach users how to build an software architecture that enables software systems to evolve.  
 
-
-
-
-
 # Overview
 
 Hundreds of billions of dollars are being wasted on software development each year on failed software projects.  This project discusses how to build a software system that is capable of being continuously evolved while running.  
