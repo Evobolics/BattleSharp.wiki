@@ -31,7 +31,7 @@ This document is a 'living' document that is used to manage and describe this Ev
 
 ## Technology Stack
 
-This system will be written predominately in .NET C#.  One of the 
+This system will be written predominately in .NET C#.  One of the secondary goals of the project is demonstrate how to build evolvable systems using a computer language that business utilize; C-Sharp is one of those major languages. 
 
 # Setting up a Foundation
 
