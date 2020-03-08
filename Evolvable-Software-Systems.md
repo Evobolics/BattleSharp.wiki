@@ -52,36 +52,35 @@ The first step in constructing systems that can evolve is to build out a softwar
 
 This architecture will be broken up into at least five separate solutions. The first one, will house the core base libraries that everything else will be built upon. The second one will allow for object to move around between systems.  The third one will be used to build a data framework.  The last one, for now, will hold the BattleSharp source code that utilizes this framework.   
 
-## Core Base Libraries
+## Core - Enabling the Object Ecosystem
 
-* Evo.Base.Ioc
-* Evo.Base.Results
-* Evo.Base.Json
-* Evo.Base.Rest
-* Evo.Base.Http
-* Evo.Base.Exceptions
-* Evo.Base.Messaging
-* Evo.Base.Standards
+* Evo.Core.Ioc
+* Evo.Core.Results
+* Evo.Core.Json
+* Evo.Core.Rest
+* Evo.Core.Http
+* Evo.Core.Exceptions
+* Evo.Core.Messaging
+* Evo.Core.Standards
+* Evo.Core.Uow
 
-## Base Data Libraries
+## Data - Enabling Object Storage
 
-* Evo.Base.Uow
-* Evo.Base.Data
-* Evo.Base.Data.EntityFramework
-* Evo.Base.Data.EntityFramework.SqlServer
+* Evo.Data
+* Evo.Data.EntityFramework
+* Evo.Data.EntityFramework.SqlServer
 
-## Enable Object Movement
+## Systems - Enabling Object Movement
 
-* Evo.Base.Identification
-* Evo.Base.TypeSystem
-* Evo.Base.Discovery
-* Evo.Base.Busing.Api
-* Evo.Base.Busing.MessageQueuing
-* Evo.Base.Busing.Clients
-
+* Evo.Systems.Identification
+* Evo.Systems.TypeSystem
+* Evo.Systems.Discovery
+* Evo.Systems.Busing.Api
+* Evo.Systems.Busing.MessageQueuing
+* Evo.Systems.Busing.Clients
 
 
-## Evolutionary Libraries
+## Dynamics- Enabling Objects to Evolve
 
 These libraries will allow for systems to be able to continuously evolve in change while the application is running.  
 
