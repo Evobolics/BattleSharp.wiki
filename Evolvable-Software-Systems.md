@@ -1,5 +1,5 @@
 # Abstract
-The purpose of this website is to teach users how to build an software architecture that enables software systems to change.  
+The purpose of this website is to teach users how to build an software architecture that enables software systems to evolve.  
 
 
 
