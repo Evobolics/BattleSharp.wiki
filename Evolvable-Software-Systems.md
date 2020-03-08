@@ -35,18 +35,26 @@ This system will be written predominately in .NET C#.  One of the secondary goal
 
 # Setting up a Foundation
 
-The first step in constructing systems that can evolve is to build out a software information platform that enables a software system to evolve.  
+The first step in constructing systems that can evolve is to build out a software information platform that enables a software system to be constructed using standard building blocks.
 
-## Core Libraries
+## Core Base Libraries
 
 * Evo.Base.Ioc
-* Evo.Base.Identification
+* Evo.Base.Results
 * Evo.Base.Json
 * Evo.Base.Rest
-* Evo.Base.Standards
-* Evo.Base.Busing
 * Evo.Base.Http
 * Evo.Base.Exceptions
+* Evo.Base.Messaging
+* Evo.Base.Standards
+
+* Core Object Movement 
+
+
+
+* Evo.Base.Busing
+
+* Evo.Base.Identification
 
 ## Base Data Libraries
 
