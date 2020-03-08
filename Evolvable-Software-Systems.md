@@ -19,7 +19,11 @@ The primary goal of this project is to teach others how to build evolvable softw
 
 ### Secondary Goals
 
-Demonstrate how to build evolvable systems using a language that businesses often utilize. 
+In addition to the primary goal above, this software development program has the following secondary goals:
+
+* Demonstrate how to build evolvable systems using a language that businesses often utilize. 
+* Explain how the designs came to their current implementations.  
+
 
 ### Milestones
 
