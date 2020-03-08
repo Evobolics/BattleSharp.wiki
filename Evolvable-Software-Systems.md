@@ -11,7 +11,7 @@ Hundreds of billions of dollars are being wasted on software development each ye
 
 ## Problem Statement
 
- Software engineers need to learn how to create evolvable software systems. 
+ Software engineers need to learn how to engineer evolvable software systems.  
 
 ## Picture of Success
 
