@@ -36,7 +36,7 @@ This system will be written predominately in .NET C#.  One of the secondary goal
 
 # Setting up a Foundation
 
-The first step in constructing systems that can evolve is to build out a software information platform that enables a software system to be constructed using standard building blocks.
+The first step in constructing systems that can evolve is to build out a software information platform that enables a software system to be constructed using standard building blocks.  Any software engineer should have the goal to escape research and development and be able to construct systems in modular fashion.  Without modules, it is not possible to break a system design down predictable sized pieces.  This set of libraries helps a developer have the ability to create modular software.
 
 ## Core Base Libraries
 
