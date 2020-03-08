@@ -51,6 +51,13 @@ This architecture will be broken up into at least five separate solutions. The f
 * Evo.Base.Messaging
 * Evo.Base.Standards
 
+## Base Data Libraries
+
+* Evo.Base.Uow
+* Evo.Base.Data
+* Evo.Base.Data.EntityFramework
+* Evo.Base.Data.EntityFramework.SqlServer
+
 ## Enable Object Movement
 
 * Evo.Base.Identification
@@ -60,12 +67,7 @@ This architecture will be broken up into at least five separate solutions. The f
 * Evo.Base.Busing.MessageQueuing
 * Evo.Base.Busing.Clients
 
-## Base Data Libraries
 
-* Evo.Base.Uow
-* Evo.Base.Data
-* Evo.Base.Data.EntityFramework
-* Evo.Base.Data.EntityFramework.SqlServer
 
 ## Evolutionary Libraries
 
