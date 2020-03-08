@@ -38,7 +38,7 @@ This system will be written predominately in .NET C#.  One of the secondary goal
 
 The first step in constructing systems that can evolve is to build out a software information platform that enables a software system to be constructed using standard building blocks.  Any software engineer should have the goal to escape research and development and be able to construct systems in modular fashion.  Without modules, it is not possible to break a system design down predictable sized pieces.  This set of libraries helps a developer have the ability to create modular software.
 
-This solution will be setup in two separate repositories. The first one, 
+This architecture will be broken up into at least five separate solutions. The first one, will house the core base libraries that everything else will be built upon. The second one will allow for object to move around between systems.  The third one will be used to build a data framework.  The last one, for now, will hold the BattleSharp source code that utilizes this framework.   
 
 ## Core Base Libraries
 
@@ -66,6 +66,14 @@ This solution will be setup in two separate repositories. The first one,
 * Evo.Base.Data
 * Evo.Base.Data.EntityFramework
 * Evo.Base.Data.EntityFramework.SqlServer
+
+## Evolutionary Libraries
+
+These libraries will allow for systems to be able to continuously evolve in change while the application is running.  
+
+## BattleSharp Libraries
+
+These libraries will utilize the above libraries to build a game engine so the concepts can be visualized and played around with in fun enviornment.
 
 # Core Patterns
 
