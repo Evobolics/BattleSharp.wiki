@@ -21,7 +21,7 @@ A .NET software platform that can host a software system capable of being change
 
 The primary goal of this project is to teach others how to build evolvable software systems and construct a game platform by the end of 2020, similar to [battlecode](https://www.battlecode.org/), that allows for two components AI to compete and evolve based upon other competing AIs.  The former is to _help_ craft 'silver bullet' for software engineers and inspire others to continue this line of research; more than one solution will be needed since software never stops evolving.   The later is mostly for fun since games are a hobby.
 
-# Secondary Goals
+### Secondary Goals
 
 Demonstrate how to build evolvable systems using a language that businesses often utilize. 
 
