@@ -23,6 +23,8 @@ The primary goal of this project is to teach others how to build evolvable softw
 
 # Secondary Goals
 
+Demonstrate how to build evolvable systems using a language that businesses often utilize. 
+
 ## About this Document
 
 This document is a 'living' document that is used to manage and describe this Evobolics software development program. 
