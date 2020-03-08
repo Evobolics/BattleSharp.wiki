@@ -17,9 +17,11 @@ Hundreds of billions of dollars are being wasted on software development each ye
 
 A .NET software platform that can host a software system capable of being changed continuously in an incremental fashion.  
 
-## Goal
+## Goals
 
 The primary goal of this project is to teach others how to build evolvable software systems and construct a game platform by the end of 2020, similar to [battlecode](https://www.battlecode.org/), that allows for two components AI to compete and evolve based upon other competing AIs.  The former is to _help_ craft 'silver bullet' for software engineers and inspire others to continue this line of research; more than one solution will be needed since software never stops evolving.   The later is mostly for fun since games are a hobby.
+
+# Secondary Goals
 
 ## About this Document
 
@@ -33,15 +35,25 @@ This system will be written predominately in .NET C#.  One of the
 
 The first step in constructing systems that can evolve is to build out a software information platform that enables a software system to evolve.  
 
-* Evo.Base.DI
+## Core Libraries
+
+* Evo.Base.Ioc
 * Evo.Base.Identification
 * Evo.Base.Json
 * Evo.Base.Rest
 * Evo.Base.Standards
 * Evo.Base.Busing
+* Evo.Base.Http
+* Evo.Base.Exceptions
+
+## Base Data Libraries
+
+* Evo.Base.Data
+* Evo.Base.Data.EntityFramework
+* Evo.Base.Data.EntityFramework.SqlServer
 
 
-
+* BattleSharp
 * DI Setup
 * Json Setup
 * Rest Setup
