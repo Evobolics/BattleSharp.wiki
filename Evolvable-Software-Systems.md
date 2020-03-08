@@ -13,7 +13,7 @@ Hundreds of billions of dollars are being wasted on software development each ye
 
  Software engineers need to learn how to create evolvable software systems. 
 
-##Picture of Success
+## Picture of Success
 
 A .NET software platform that can host a software system capable of being changed continuously in an incremental fashion.  
 
