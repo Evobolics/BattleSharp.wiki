@@ -40,13 +40,11 @@ This system will be written predominately in .NET C#.  One of the secondary goal
 
 # Source Code
 
-Source code for this project is setup in two major repositories.
+Source code for this project is setup in two major azure projects.  The first one is named Base and the second is named BattleSharp.
 
-All of the base libraries are in repos setup in azure devops project. 
+* [Base Libraries](https://dev.azure.com/evobolics/_git/Base)
 
-[Base Libraries](https://dev.azure.com/evobolics/_git/Base)
-
-[BattleSharp Libraries](https://dev.azure.com/evobolics/_git/BattleSharp)
+* [BattleSharp Libraries](https://dev.azure.com/evobolics/_git/BattleSharp)
 
 # Setting up a Foundation
 
