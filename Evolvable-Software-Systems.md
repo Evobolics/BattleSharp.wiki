@@ -58,6 +58,7 @@ The first step in constructing systems that can evolve is to build out a softwar
 
 ## Base Data Libraries
 
+* Evo.Base.Uow
 * Evo.Base.Data
 * Evo.Base.Data.EntityFramework
 * Evo.Base.Data.EntityFramework.SqlServer
