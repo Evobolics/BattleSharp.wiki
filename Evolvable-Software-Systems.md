@@ -26,16 +26,15 @@ Setting up a system to be able to evolve:
 
 # Setting up a Foundation
 
-Evo.Base.DI
-Evo.Base.Identification
-Evo.Base.Json
-Evo.Base.Rest
-Evo.Base.Rest
+* Evo.Base.DI
+* Evo.Base.Identification
+* Evo.Base.Json
+* Evo.Base.Rest
+* Evo.Base.Rest
 
 * DI Setup
 * Json Setup
 * Rest Setup
-
 * Object Busing
 * Type System
 * Unique Id Generation
