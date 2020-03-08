@@ -54,15 +54,26 @@ The first step in constructing systems that can evolve is to build out a softwar
 * Evo.Base.Data.EntityFramework
 * Evo.Base.Data.EntityFramework.SqlServer
 
+# Core Patterns
 
-* BattleSharp
-* DI Setup
-* Json Setup
-* Rest Setup
-* Object Busing
-* Type System
-* Unique Id Generation
-* Switching out Components
-* Enabling
+## Separation of Models and Services
+
+## Use Extension Methods to Give Models Methods
+
+## Link Extension Methods to DI
+
+# Data Patterns
+
+## Unit of Work
+
+## Logic Pattern
+
+## Data Pattern
+
+
+
+
+
+
 
 
