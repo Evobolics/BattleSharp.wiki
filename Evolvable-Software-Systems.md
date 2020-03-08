@@ -25,6 +25,11 @@ The primary goal of this project is to teach others how to build evolvable softw
 
 Demonstrate how to build evolvable systems using a language that businesses often utilize. 
 
+### Milestones
+
+Development of a Standard API Library
+Development of a Standard Busing Library
+
 ## About this Document
 
 This document is a 'living' document that is used to manage and describe this Evobolics software development program. 
@@ -48,13 +53,12 @@ The first step in constructing systems that can evolve is to build out a softwar
 * Evo.Base.Messaging
 * Evo.Base.Standards
 
-* Core Object Movement 
-
-
-
-* Evo.Base.Busing
+## Enable Object Movement
 
 * Evo.Base.Identification
+* Evo.Base.Busing.Api
+* Evo.Base.Busing.MessageQueuing
+* Evo.Base.Busing.Clients
 
 ## Base Data Libraries
 
