@@ -38,6 +38,16 @@ This document is a 'living' document that is used to manage and describe this Ev
 
 This system will be written predominately in .NET C#.  One of the secondary goals of the project is demonstrate how to build evolvable systems using a computer language that business utilize; C-Sharp is one of those major languages. 
 
+# Source Code
+
+Source code for this project is setup in two major repositories.
+
+All of the base libraries are in repos setup in azure devops project. 
+
+[Base Libraries](https://dev.azure.com/evobolics/_git/Base)
+
+[BattleSharp Libraries](https://dev.azure.com/evobolics/_git/BattleSharp)
+
 # Setting up a Foundation
 
 The first step in constructing systems that can evolve is to build out a software information platform that enables a software system to be constructed using standard building blocks.  Any software engineer should have the goal to escape research and development and be able to construct systems in modular fashion.  Without modules, it is not possible to break a system design down predictable sized pieces.  This set of libraries helps a developer have the ability to create modular software.
